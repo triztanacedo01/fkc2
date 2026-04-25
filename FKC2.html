@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <title>Triggers Task 2</title>
+</head>
+
+<body>
+
+  <div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <div>
+        <h2 class="mb-0">Foreign Key Constraint Task 2</h2>
+      </div>
+      <div class="text-end">
+        <h5 class="mb-0 text-start">Monch Walter P. Quines</h5>
+        <h5 class="mb-0 text-start">Bryl James Pagalan</h5>
+        <h5 class="mb-0 text-start">Tristan Acedo</h5>
+
+
+        <p class="text-start">BSIT 2B IT223</p>
+      </div>
+
+
+    </div>
+    <div class="container">
+      <div class="card shadow-lg mb-5 bg-body rounded">
+        <div class="ratio ratio-16x9">
+          <iframe src="https://drive.google.com/file/d/1mchLgNfkBLIMb8C4tkJ6eEVR_B7m21Zn/preview?&mute"  allowfullscreen style="border-top-left-radius: 0.25rem; border-top-right-radius: 0.25rem;"></iframe>
+        </div>
+        <div class="card-body">
+          <h5 class="card-title ps-2">Result</h5>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="card shadow-lg mb-5 bg-body rounded">
+          <div class="card-body">
+            <h3 class="card-title ps-2">Task 2</h3>
+            <div class="container">
+                <h5 class=""><b>2.</b> Yes, 1 row inserted.</h5>
+                <h5 class=""><b>3.</b> Yes</h5>
+                <h5 class=""><b>5.</b> No, Cannot add or update a child row. Since the 300 branch id does not exist in the parent table.</h5>
+                <h5 class=""><b>6.</b> No, Cannot add or update a child row. Again because the 300 branch does not exist in the branch table, and cant reference the 300 for the child data in the staff table.</h5>
+                <h5 class=""><b>7.</b> Yes</h5>
+                <h5 class=""><b>8.</b> Yes, 1 row inserted</h5>
+                <h5 class=""><b>9.</b> Yes, 1 row</h5>
+                <h5 class=""><b>10.</b> After deleting the branch 100 this action cascades onto the child table removing the data that refrencing the branch 100.</h5>
+                <h5 class=""><b>13.</b> No, if the data exist. Cannot delete or update parent row. It cannot be deleted since by setting the foreign key constraint to <b style="color: rgb(230, 66, 66);">ON DELETE NO ACTION</b> (it restricts the action) by telling the database not to delete the data if there are still staff assigned to it.</h5>
+                <h5 class=""><b>14.</b> Yes, 1 row affected.</h5>
+                <h5 class=""><b>15.</b> From what I've observed it creates a link between two table adding more structure to the tables. By creating foreign key constrain this creates some sort of Parent and child relationship in which the staff table are referencing the branch table Bno.</h5>
+            </div>
+        </div>
+    </div>
+
+  </div>
+
+
+
+
+</body>
+
+</html>
